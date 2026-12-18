@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://posedko863.github.io/mr-freeman-site/sitemap.xml
